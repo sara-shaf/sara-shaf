@@ -86,6 +86,17 @@
    "doi": "10.1111/ijcs.70199"
   },
   {
+   "t": "LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices",
+   "y": 2026,
+   "v": "Machine Learning and Knowledge Extraction",
+   "a": [
+    "S. Shafiee"
+   ],
+   "j": true,
+   "th": "ai",
+   "doi": "10.3390/make8120414"
+  },
+  {
    "t": "Synthetic data generation in manufacturing: a review of methods, domains, and emerging trends",
    "y": 2026,
    "v": "Procedia CIRP",

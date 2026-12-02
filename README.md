@@ -67,11 +67,12 @@ I'm a Senior Researcher / Associate Professor at DTU's Department of Civil and M
 
 Click a cluster to see its papers. Newest first.
 
-<details><summary>🟡 <b>AI, agents &amp; digital manufacturing</b> · 10 papers · 2022–2026 · <i>agentic, llm, data</i></summary>
+<details><summary>🟡 <b>AI, agents &amp; digital manufacturing</b> · 11 papers · 2022–2026 · <i>llm, agentic, data</i></summary>
 
 - **2026** · [Agentic Data Analysis for Intelligent Manufacturing: Benchmark-Driven Evaluation of Agentic vs. Direct LLM Approaches](https://scholar.google.com/scholar?q=Agentic%20Data%20Analysis%20for%20Intelligent%20Manufacturing%3A%20Benchmark-Driven%20Evaluation%20of%20Agentic%20vs.%20Direct%20LLM%20Approaches) · *Procedia CIRP* · [code](https://github.com/Nastaran95/agentic-man-da)
 - **2026** · [CPJudgeBench: Meta-Evaluation of LLM Judges for Constraint Programming through Solution-Space Semantics](https://doi.org/10.18653/2026.emnlp-main.1648) · *EMNLP 2026 (Main)* · [code](https://github.com/Nastaran95/CPJudgeBench)
 - **2026** · [Evaluating Agentic AI Systems in Manufacturing: A Review of Taxonomy, Challenges and Future Directions](https://doi.org/10.1109/AAIML67890.2026.11498174) · *2026 International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML)* · [code](https://github.com/Nastaran95/manufacturing-agentic-evaluation)
+- **2026** · [LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices](https://doi.org/10.3390/make8120414) · *Machine Learning and Knowledge Extraction*
 - **2026** · [Synthetic data generation in manufacturing: a review of methods, domains, and emerging trends](https://scholar.google.com/scholar?q=Synthetic%20data%20generation%20in%20manufacturing%3A%20a%20review%20of%20methods%2C%20domains%2C%20and%20emerging%20trends) · *Procedia CIRP*
 - **2025** · [Generative AI in manufacturing: A literature review of recent applications and future prospects](https://doi.org/10.1016/j.procir.2025.01.001) · *Procedia CIRP*
 - **2025** · [Synthetic data generation in manufacturing: A review of ethical and bias challenges](https://doi.org/10.1145/3800227.3800303) · *Proceedings of the 2025 5th International Conference on Big Data, Artificial Intelligence and Risk Management*
@@ -192,7 +193,7 @@ Click a cluster to see its papers. Newest first.
 
 </details>
 
-<details><summary>🟠 <b>Collaborations beyond engineering</b> · 4 papers · 2015–2022 · <i>earnings, threshold, amounts</i></summary>
+<details><summary>🟠 <b>Collaborations beyond engineering</b> · 4 papers · 2015–2022 · <i>earnings, amounts, threshold</i></summary>
 
 - **2022** · [Investigate earnings management at the sensitive earnings amounts’ threshold of companies with high financial leverage](https://scholar.google.com/scholar?q=Investigate%20earnings%20management%20at%20the%20sensitive%20earnings%20amounts%E2%80%99%20threshold%20of%20companies%20with%20high%20financial%20leverage) · *Management Accounting*
 - **2022** · [The Examination of Real Earnings Management on the Threshold of Sensitive Earnings Amounts](https://scholar.google.com/scholar?q=The%20Examination%20of%20Real%20Earnings%20Management%20on%20the%20Threshold%20of%20Sensitive%20Earnings%20Amounts) · *Journal of Management Accounting and Auditing Knowledge*
