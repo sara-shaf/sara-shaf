@@ -14,6 +14,9 @@ from pathlib import Path
 ORCID_ID = "0000-0001-9433-5060"
 API_URL = f"https://pub.orcid.org/v3.0/{ORCID_ID}/works"
 README_PATH = Path(__file__).resolve().parent.parent / "README.md"
+# Venues kept with the research map, used when ORCID lists a work without one
+# (conference papers often have no journal title in ORCID).
+MAP_PATH = README_PATH.parent / "research-map-data.json"
 MAX_ITEMS = 8
 
 START_MARKER = "<!--PUBLICATIONS:START-->"
@@ -27,7 +30,19 @@ def fetch_works():
     return data.get("group", [])
 
 
-def extract_entry(group):
+def norm_title(title):
+    return re.sub(r"[^a-z0-9]", "", title.lower())[:70]
+
+
+def known_venues():
+    try:
+        pubs = json.loads(MAP_PATH.read_text(encoding="utf-8"))["pubs"]
+    except (OSError, ValueError, KeyError):
+        return {}
+    return {norm_title(p["t"]): p["v"] for p in pubs if p.get("v")}
+
+
+def extract_entry(group, venues=None):
     """Pull the most useful work-summary out of a group (ORCID groups duplicate
     submissions of the same work together)."""
     summaries = group.get("work-summary", [])
@@ -41,6 +56,8 @@ def extract_entry(group):
         .get("value", "Untitled")
     )
     journal = (summary.get("journal-title") or {}).get("value")
+    if not journal and venues:
+        journal = venues.get(norm_title(title))
     date = summary.get("publication-date") or {}
     year = (date.get("year") or {}).get("value")
 
@@ -67,7 +84,8 @@ def format_line(entry):
 
 def main():
     groups = fetch_works()
-    entries = [extract_entry(g) for g in groups]
+    venues = known_venues()
+    entries = [extract_entry(g, venues) for g in groups]
     entries = [e for e in entries if e]
     # Skip editorial notices (retractions, corrections, errata) — not research outputs
     skip = re.compile(r"^\s*(retraction|correction|erratum|corrigendum|expression of concern)", re.I)

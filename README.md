@@ -42,12 +42,12 @@ I'm a Senior Researcher / Associate Professor at DTU's Department of Civil and M
 ### 📚 Recent publications
 
 <!--PUBLICATIONS:START-->
-- [LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices](https://doi.org/10.3390/make8120414) — Machine Learning and Knowledge Extraction · 2026
 - [How Consumer Attention Shapes Personalized Experiences in Generative AI Products: A Configurational Perspective](https://doi.org/10.1111/ijcs.70199) — International Journal of Consumer Studies · 2026
 - [CPJudgeBench: Meta-Evaluation of LLM Judges for Constraint Programming through Solution-Space Semantics](https://doi.org/10.18653/2026.emnlp-main.1648) — Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing · 2026
 - [Evaluating Agentic AI Systems in Manufacturing: A Review of Taxonomy, Challenges and Future Directions](https://doi.org/10.1109/AAIML67890.2026.11498174) — Proceedings of the 2026 International Conference on Advances in Artificial Intelligence and Machine Learning · 2026
-- [Synthetic data generation in manufacturing: A review of ethical and bias challenges](https://doi.org/10.1145/3800227.3800303) — 2025
-- [Unsupervised Deep Learning for Rolling Bearing Anomaly Detection](https://doi.org/10.1145/3800227.3800273) — 2025
+- [LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices](https://doi.org/10.3390/make8120414) — Machine Learning and Knowledge Extraction · 2026
+- [Synthetic data generation in manufacturing: A review of ethical and bias challenges](https://doi.org/10.1145/3800227.3800303) — Proceedings of the 2025 5th International Conference on Big Data, Artificial Intelligence and Risk Management · 2025
+- [Unsupervised Deep Learning for Rolling Bearing Anomaly Detection](https://doi.org/10.1145/3800227.3800273) — Proceedings of the 2025 5th International Conference on Big Data, Artificial Intelligence and Risk Management · 2025
 - [Enhancing efficiency and sustainability in construction: a product configurator for customizable off-site building solutions](https://doi.org/10.1080/17452007.2024.2434589) — Architectural Engineering and Design Management · 2025
 - [Diversity and Team Learning in Intraorganizational Project Teams: The Mediating Role of Shared Leadership](https://doi.org/10.1177/87569728241270600) — Project Management Journal · 2025
 <!--PUBLICATIONS:END-->
